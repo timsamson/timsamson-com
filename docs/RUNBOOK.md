@@ -1,6 +1,6 @@
 ---
 status: draft
-updated: 2026-11-06
+updated: 2026-12-09
 purpose: How to deploy, operate and fix it.
 ---
 
@@ -31,6 +31,9 @@ purpose: How to deploy, operate and fix it.
 ## Credentials and external dependencies
 - This repo holds no secrets. Deploys use the Cloudflare account's Git integration (credential lives in Cloudflare/GitHub, not here).
 - Google OAuth consent screen for Chief of Staff links to `/privacy`. App verification status and any consent expiry are tracked in agent-platform, not here (Q4).
+
+## Commit identity
+- Commit only as `Tim Samson <9625746+timsamson@users.noreply.github.com>` (D-005). Check with `git config user.email` before committing from a new machine or clone.
 
 ## Expiring credentials
 | What | Expires | Renew by |

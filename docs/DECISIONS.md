@@ -1,6 +1,6 @@
 ---
 status: current
-updated: 2026-11-06
+updated: 2026-12-09
 purpose: Decisions. Accepted records are never edited.
 ---
 
@@ -31,3 +31,10 @@ Backfilled from history; "Why" is inferred and marked as such.
 - **Decision:** nothing is planned; the site stays as built until Tim asks for new work.
 - **Why:** Tim answered Q3 with "nothing planned". Alternatives offered and not chosen: new posts, design refresh, RSS and SEO.
 - **Affects:** docs/BUILD-PLAN.md (Later), docs/SOLUTION.md
+
+### D-005 · Rewrite history to remove non-noreply commit emails
+- **Status:** accepted · 2026-12-09
+- **Decision:** rewrite every branch with `git filter-repo --mailmap` so all commits use `9625746+timsamson@users.noreply.github.com`, then force-push. Future commits use only the noreply address.
+- **Why:** the repo is public. Commit `bb18edf` (README rewrite) showed Tim's work email, which tied this personal account to his employer, and commit `bdd2a7a` showed a personal email. Tim chose the rewrite over leaving them. File contents did not change.
+- **Affects:** all commit hashes. Old → new: `bdd2a7a` → `e0c2d26`, `bb18edf` → `13ddfad`, `f4f8115` → `2da7e72`. Records above that cite old hashes (D-001, D-003) keep them; use this map. Current docs updated to the new hashes.
+

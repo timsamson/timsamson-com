@@ -1,6 +1,6 @@
 ---
 status: current
-updated: 2026-11-06
+updated: 2026-12-09
 purpose: Agent entry point. Read this first.
 ---
 
@@ -8,7 +8,7 @@ purpose: Agent entry point. Read this first.
 
 ## What this is
 - Tim Samson's personal site and blog, "Coasters and Cupcakes": https://timsamson.com (Astro static site, Cloudflare Pages project `timsamson-com`).
-- Also hosts `/privacy`, the policy linked from the Chief of Staff (agent-platform) Google OAuth consent screen (`src/pages/privacy.astro`, commit f4f8115).
+- Also hosts `/privacy`, the policy linked from the Chief of Staff (agent-platform) Google OAuth consent screen (`src/pages/privacy.astro`, commit 2da7e72).
 - Personal repo (`timsamson/timsamson-com`): docs live in this repo. Not RocketRez infra; reads no production data (README.md).
 
 ## Read in this order
